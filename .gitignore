@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.cache/
+.venv/
+venv/
+.env
+.pytest_cache/
+.DS_Store
+*.parquet
+*.csv
+!symbols.txt
