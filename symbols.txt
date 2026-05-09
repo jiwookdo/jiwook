@@ -9,3 +9,6 @@ TSLA
 AMD
 AVGO
 CRM
+# KOSPI examples
+003230.KS  # 삼양식품
+010130.KS  # 고려아연

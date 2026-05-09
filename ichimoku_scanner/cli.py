@@ -23,7 +23,12 @@ def _load_symbols(args) -> list[str]:
         return args.symbols
     if args.symbols_file:
         path = Path(args.symbols_file)
-        return [s.strip() for s in path.read_text().splitlines() if s.strip() and not s.startswith("#")]
+        out: list[str] = []
+        for raw in path.read_text().splitlines():
+            line = raw.split("#", 1)[0].strip()  # strip inline comments
+            if line:
+                out.append(line)
+        return out
     raise SystemExit("Provide symbols positionally or with --symbols-file")
 
 
